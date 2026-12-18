@@ -1,6 +1,6 @@
 ### Hi there, I'm Amber Zunaira 👋
 
-I'm a **BCA student** committed to daily, consistent learning—building strong foundations in **Data Structures & Algorithms (C++)** and **Full Stack Development**.
+I'm a **BCA student** committed to daily, consistent learning—building strong foundations in **Data Structures & Algorithms (C++)** and **Full-Stack Web Development**.
 
 ---
 
