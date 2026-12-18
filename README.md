@@ -6,7 +6,7 @@ I'm a **BCA student** committed to daily, consistent learning—building strong 
 
 ### 🎯 Current Focus
 - 🔭 Actively solving **C++ DSA** problems following the **Apna College (Shradha Khapra)** playlist (currently in **Arrays & Vectors**).
-- 🌱 Building practical web development projects and lab work in **Full Stack**.
+- 🌱 Starting practical web development and full-stack learning.
 - 📅 **Daily goal:** Write, understand, and push at least one clean piece of code every day.
 
 ---
